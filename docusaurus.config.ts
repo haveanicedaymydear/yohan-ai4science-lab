@@ -4,7 +4,7 @@ import type * as Preset from '@docusaurus/preset-classic';
 
 const config: Config = {
   title: 'Yohan Zhou',
-  tagline: 'Developmental Robotics and World-Model Learning',
+  tagline: 'Computational Principles of Mind, Intelligence and Perception',
   favicon: 'img/favicon.ico',
 
   future: {
@@ -46,7 +46,7 @@ const config: Config = {
       {
         name: 'keywords',
         content:
-          'Yohan Zhou, developmental robotics, world models, agent memory, active learning',
+          'Yohan Zhou, computational neuroscience, NeuroAI, computational perception, haptics, developmental robotics, embodied intelligence, world models, agent memory',
       },
       { name: 'author', content: 'Yohan Zhou' },
     ],
