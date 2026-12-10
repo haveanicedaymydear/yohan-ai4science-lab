@@ -1,7 +1,8 @@
 # Yohan Zhou · Research Portfolio
 
 Source for [yohanlab.vercel.app](https://yohanlab.vercel.app), with selected research
-and notes on developmental robotics, world-model learning, and bounded agent memory.
+and notes on the computational principles of mind, intelligence and perception.
+Current projects focus on developmental robotics, world-model learning, and bounded agent memory; emerging research interests include NeuroAI, computational neuroscience, and haptic perception.
 
 ## Installation
 
