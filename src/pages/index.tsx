@@ -74,7 +74,7 @@ const projects = [
   },
   {
     label: 'TEXT DETECTION',
-    status: 'Manuscript in preparation',
+    status: 'Research prototype · manuscript previously submitted',
     title: 'DTD-LRC',
     subtitle: 'Uncertainty-Gated Evidence Escalation for Open-World AI-Generated Text Detection',
     description:
@@ -94,6 +94,14 @@ const projects = [
 ];
 
 const agenda = [
+  {
+    title: 'Biological intelligence and NeuroAI',
+    text: 'Which computational mechanisms underlie adaptive biological intelligence, and how can hypotheses about those mechanisms be tested in artificial agents?',
+  },
+  {
+    title: 'Computational perception and haptics',
+    text: 'How do physical stimuli, action and prior experience shape tactile perception? Can psychophysical experiments and computational models guide hardware-based haptic synthesis and the extension of sensory capabilities?',
+  },
   {
     title: 'World-model revision',
     text: 'How can an agent actively gather evidence to distinguish observation noise from a change in the world?',
@@ -129,13 +137,13 @@ function Hero() {
         <div className={styles.heroCopy}>
           <div className={styles.eyebrow}>
             <span className={styles.statusDot} />
-            DEVELOPMENTAL ROBOTICS · WORLD MODELS
+            MIND · INTELLIGENCE · PERCEPTION
           </div>
           <Heading as="h1" className={styles.heroTitle}>
             Yohan Zhou (Liuyuehan Zhou)
           </Heading>
           <p className={styles.heroLead}>
-            I am an incoming MSc student in Robotics and Intelligent Systems at Nanyang Technological University (January 2027), with a First Class Honours BSc in Computing Science. My research focuses on developmental robotics: how autonomous agents learn and revise models of themselves and a changing world, and how they use those models to guide continual adaptation under resource constraints.
+            I will begin my MSc in Robotics and Intelligent Systems at Nanyang Technological University in January 2027. I hold a First Class Honours BSc in Computing Science from Coventry University. My research centres on the computational principles of mind, intelligence and perception. My current work investigates how embodied agents develop, maintain and revise models of themselves and their surroundings; my emerging interests connect computational neuroscience and NeuroAI with the modelling, synthesis and extension of human perception.
           </p>
           <div className={styles.heroActions}>
             <a className={styles.primaryButton} href="#research">
@@ -159,7 +167,7 @@ function Hero() {
           <div className={styles.identityCard}>
             <div>
               <span className={styles.identityLabel}>CURRENT FOCUS</span>
-              <strong>Developmental robotics · self–world models · bounded memory</strong>
+              <strong>Computational principles of mind, intelligence and perception</strong>
             </div>
             <a href="mailto:ZHOU0729@e.ntu.edu.sg" aria-label="Email Yohan Zhou">
               ZHOU0729@e.ntu.edu.sg
@@ -259,7 +267,7 @@ function Contact() {
       <div className={`container ${styles.contactInner}`}>
         <div>
           <Heading as="h2">Contact</Heading>
-          <p>Open to visiting research opportunities in developmental robotics, robot learning, and adaptive intelligent systems in 2027.</p>
+          <p>Open to research internships and visiting research opportunities in 2027, particularly in NeuroAI, computational neuroscience, embodied intelligence, robot learning, and computational perception and haptics.</p>
         </div>
         <a href="mailto:ZHOU0729@e.ntu.edu.sg" className={styles.contactButton}>
           ZHOU0729@e.ntu.edu.sg <span aria-hidden="true">↗</span>
@@ -273,7 +281,7 @@ export default function Home(): ReactNode {
   return (
     <Layout
       title="Research Portfolio"
-      description="Research portfolio of Yohan (Liuyuehan) Zhou: developmental robotics, self–world change attribution, world-model revision, and bounded agent memory.">
+      description="Research portfolio of Yohan (Liuyuehan) Zhou: computational principles of mind, intelligence and perception; NeuroAI, developmental robotics, self–world models and haptic perception.">
       <main className={styles.page}>
         <Hero />
         <Research />
